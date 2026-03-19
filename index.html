@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FeedbackLane Lab</title>
+    <meta
+      name="description"
+      content="FeedbackLane Lab turns scattered client feedback into one clear review lane, a priority list, a defer queue, and a forwardable response."
+    />
+    <meta property="og:title" content="FeedbackLane Lab" />
+    <meta
+      property="og:description"
+      content="Sort noisy feedback into a tighter revision lane with a client-safe update."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="glow glow-a"></div>
+    <div class="glow glow-b"></div>
+    <main class="page">
+      <section class="hero panel">
+        <div class="hero-copy">
+          <p class="eyebrow">Revision focus for freelancers and lean teams</p>
+          <h1>FeedbackLane Lab</h1>
+          <p class="hero-text">
+            Turn scattered feedback into one clean review lane, the active
+            revision priorities, the items to park, and a message you can send
+            without rewriting.
+          </p>
+        </div>
+        <div class="hero-side">
+          <p class="mini-label">Useful for</p>
+          <ul>
+            <li>design revision loops</li>
+            <li>copy or page approval rounds</li>
+            <li>client feedback spread across too many channels</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <section class="panel input-panel">
+          <div class="section-head">
+            <h2>Input</h2>
+            <p>Describe the work, the feedback pile, and what matters most right now.</p>
+          </div>
+
+          <form id="laneForm">
+            <label>
+              Project or asset
+              <input
+                id="project"
+                name="project"
+                type="text"
+                placeholder="Homepage conversion redesign"
+              />
+            </label>
+
+            <label>
+              Review goal
+              <input
+                id="goal"
+                name="goal"
+                type="text"
+                placeholder="Reach approval without another full revision cycle"
+              />
+            </label>
+
+            <label>
+              Feedback items
+              <textarea
+                id="feedback"
+                name="feedback"
+                rows="6"
+                placeholder="Tighten hero headline&#10;Swap first testimonial&#10;Reduce CTA button width&#10;Update footer legal line&#10;Polish internal notes"
+              ></textarea>
+            </label>
+
+            <label>
+              Main constraint
+              <input
+                id="constraint"
+                name="constraint"
+                type="text"
+                placeholder="Only one reviewer window remains today"
+              />
+            </label>
+
+            <label>
+              Risk if the review lane stays messy
+              <input
+                id="risk"
+                name="risk"
+                type="text"
+                placeholder="Approval drifts and low-value edits consume the round"
+              />
+            </label>
+
+            <div class="actions">
+              <button type="submit">Build Feedback Lane</button>
+              <button type="button" id="sampleBtn" class="ghost">Load Sample</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel output-panel">
+          <div class="section-head">
+            <h2>Output</h2>
+            <p>Copy any block into email, Slack, Notion, or a project update.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <div class="card-head">
+                <h3>Review Lane</h3>
+                <button data-copy="lane">Copy</button>
+              </div>
+              <pre id="lane"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Defer Queue</h3>
+                <button data-copy="defer">Copy</button>
+              </div>
+              <pre id="defer"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Risk Note</h3>
+                <button data-copy="riskNote">Copy</button>
+              </div>
+              <pre id="riskNote"></pre>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h3>Forwardable Response</h3>
+                <button data-copy="message">Copy</button>
+              </div>
+              <pre id="message"></pre>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <footer class="panel footer">
+        <div>
+          <p class="mini-label">Crypto payout wallet</p>
+          <code id="walletAddress">0xB3e9568A9cbB624403743340358c85CCce130893</code>
+        </div>
+        <button id="copyWallet" class="ghost">Copy Wallet</button>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
